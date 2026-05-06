@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+target/
+dist/
+node_modules/
+.angular/
+.idea/
+.vscode/
+*.class
+*.log
